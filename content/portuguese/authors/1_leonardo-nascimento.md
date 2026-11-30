@@ -11,6 +11,9 @@ social:
   - name: github
     icon: fa-brands fa-github
     link: https://github.com/leofn
+  - name: orcid
+    icon: fa-brands fa-orcid
+    link: "https://orcid.org/0000-0003-2929-1115"
   - name: twitter
     icon: fa-brands fa-twitter
     link: https://twitter.com/leofn3
