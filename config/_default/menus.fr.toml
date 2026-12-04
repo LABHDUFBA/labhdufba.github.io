@@ -27,22 +27,17 @@ url = "tools/"
 weight = 5
 
 [[main]]
-name = "Agents Académiques"
-url = "https://agentes.metodosdigitais.org/"
-weight = 6
-
-[[main]]
 name = "Dans les médias"
 url = "inthenews/"
-weight = 8
+weight = 7
 
 [[main]]
 name = "Contact"
 url = "contact/"
-weight = 9
+weight = 8
 
 [[main]]
-weight = 7
+weight = 6
 name = "Publications"
 url = "publications/"
 hasChildren = true
