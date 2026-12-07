@@ -15,4 +15,4 @@ social:
     icon: fa fa-link
     link: https://bsky.app/profile/grazielasteixeira.bsky.social
 ---
-Masterante en anthropologie sociale à l’Université fédérale de Santa Catarina (UFSC). Elle est diplômée en anthropologie de l’UFSC, en 2025, et en administration des entreprises de l’Université de Vale do Paraíba (UNIVAP), en 1998. Elle a également suivi une spécialisation de troisième cycle en administration comptable et financière à la Fundação Armando Álvares Penteado (FAAP), achevée en 2000.
+Masterante en anthropologie sociale à l’Université fédérale de Santa Catarina (UFSC) ; elle est diplômée en anthropologie de l’UFSC, en 2025, et en administration des entreprises de l’Université de Vale do Paraíba (UNIVAP), en 1998 ; elle a également suivi une spécialisation de troisième cycle en administration comptable et financière à la Fundação Armando Álvares Penteado (FAAP), achevée en 2000.
