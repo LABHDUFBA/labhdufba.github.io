@@ -15,4 +15,4 @@ social:
     icon: fa fa-link
     link: https://bsky.app/profile/grazielasteixeira.bsky.social
 ---
-圣卡塔琳娜联邦大学（UFSC）社会人类学硕士研究生。她于2025年获得UFSC人类学学士学位，于1998年获得帕拉伊巴谷大学（UNIVAP）工商管理学位，并于2000年完成阿曼多·阿尔瓦雷斯·彭特阿多基金会（FAAP）的会计与财务管理研究生课程。
+圣卡塔琳娜联邦大学（UFSC）社会人类学硕士研究生；她于2025年获得UFSC人类学学士学位，于1998年获得帕拉伊巴谷大学（UNIVAP）工商管理学位；并于2000年完成阿曼多·阿尔瓦雷斯·彭特阿多基金会（FAAP）的会计与财务管理研究生课程。

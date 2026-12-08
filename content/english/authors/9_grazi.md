@@ -15,4 +15,4 @@ social:
     icon: fa fa-link
     link: https://bsky.app/profile/grazielasteixeira.bsky.social
 ---
-Master’s student in Social Anthropology at the Federal University of Santa Catarina (UFSC). She holds a degree in Anthropology from UFSC, completed in 2025, and a degree in Business Administration from the University of Vale do Paraíba (UNIVAP), completed in 1998. She also completed a postgraduate specialization in Accounting and Financial Administration at Fundação Armando Álvares Penteado (FAAP) in 2000.
+Master’s student in Social Anthropology at the Federal University of Santa Catarina (UFSC); she holds a degree in Anthropology from UFSC, completed in 2025, and a degree in Business Administration from the University of Vale do Paraíba (UNIVAP), completed in 1998; she also completed a postgraduate specialization in Accounting and Financial Administration at Fundação Armando Álvares Penteado (FAAP) in 2000.
